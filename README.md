@@ -1,0 +1,4 @@
+- Betanzos Rosas Taylor
+- Condorios Yllapuma Jorge Enrique
+- Umasi Coaguila Geraldine Marjorie
+- Valdiva Luna Carlo Joaquin
